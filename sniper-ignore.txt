@@ -1,0 +1,14 @@
+# sniper noise filter — one regex per line (matched against owner/repo)
+# bot farms & noise repos discovered Dec 2, 2026
+^fitzss/
+^Ikalus1988/
+^SPLURT-Station/
+^relayhop/
+^coreguard-global/
+^Eaprime1/
+^szzxli/
+^auscaster/
+^rodrigompy/
+^flowese/
+^devpool-directory/    # devpool meta-tasks, same core-team lock
+^ondecentral/          # devpool test spam

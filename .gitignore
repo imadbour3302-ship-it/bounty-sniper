@@ -1,0 +1,5 @@
+queue.json
+feed-test.json
+snapshots/
+hunts/
+*.log
